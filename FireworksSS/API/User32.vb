@@ -2,7 +2,7 @@
 ' user32.dll Functions for formanaging windows, handling input, and other core user interface tasks.
 '
 '   © 2026 Remus Rigo
-'      v1.0.20261024
+'      v1.0.20261110
 '--------------------------------------------------------------------------------------------------
 
 Imports System.Runtime.InteropServices

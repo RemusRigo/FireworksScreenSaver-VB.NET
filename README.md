@@ -30,22 +30,27 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 
 ## 🛠️ Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+<br>
 ![API](https://img.shields.io/badge/API-User32-lightblue)
 ![API](https://img.shields.io/badge/API-Registry-lightblue)
+<br>
 ![RUNTIME](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
 ![RUNTIME](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
 ![RUNTIME](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
 ![status](https://img.shields.io/badge/status-completed-brightgreen) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/FireworksScreenSaver-VB.NET/total)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/FireworksScreenSaver-VB.NET/total)
 
 
 
 ## 🗺️ Roadmap
 
               ToDo: Random sizes for the explosions
+* 2026-11-27: Fix: IDE error for multiple frameworks
 * 2026-11-10: Fix: Check each monitor size, so that the explosion in the virtual screen is displayed correctly
 * 2026-11-10: Upd: Change rocket look in Preview (shrink size)
 * 2026-11-10: Upd: Change logic in frmSS.vb (initial mouse position)

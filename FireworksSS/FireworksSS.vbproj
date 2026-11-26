@@ -9,6 +9,7 @@
    <OutputType>WinExe</OutputType>
    <Platforms>x86;x64</Platforms>
    <TargetFrameworks>net48;net8.0-windows;net10.0-windows</TargetFrameworks>
+   <TargetFrameworks Condition="'$(BuildingInsideVisualStudio)' == 'true'">net10.0-windows</TargetFrameworks>
    <RootNamespace>FireworksSS</RootNamespace>
    <StartupObject>FireworksSS.Main</StartupObject>
    <UseWindowsForms>true</UseWindowsForms>
